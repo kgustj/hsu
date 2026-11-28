@@ -8,12 +8,10 @@ __pycache__/
 # Node
 node_modules/
 
-# progbasic-c: 컴파일된 실행 파일 (확장자 없는 파일, a.out)
-progbasic-c/**
-!progbasic-c/**/
-!progbasic-c/**/*.*
-progbasic-c/**/.DS_Store
-progbasic-c/**/a.out
+# progbasic-c: .c 소스와 포맷 설정만 올림 (컴파일 결과물 제외)
+progbasic-c/*
+!progbasic-c/*.c
+!progbasic-c/.clang-format
 
 # oop-java: 빌드 결과물, 교수님 배포 실행 파일(.class)
 oop-java/bin/
