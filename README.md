@@ -4,7 +4,7 @@
 
 | 폴더 | 학기 | 과목 | 내용 |
 |---|---|---|---|
-| [`programming-c`](programming-c) | 24-1 | 컴퓨터프로그래밍 | C 실습 코드 (파일 이름 앞 숫자가 주차, 01~13) |
+| [`progbasic-c`](progbasic-c) | 24-1 | 컴퓨터프로그래밍 | C 실습 코드 (파일 이름 앞 숫자가 주차, 01~13) |
 | [`webdev-js`](webdev-js) | 26-2 | 웹프로그래밍 | 주차별 HTML·CSS·JavaScript 실습 (DOM, 이벤트, 캔버스, 웹 스토리지, Map, Node.js 서버, MySQL) |
 | [`bigdata-py`](bigdata-py) | 26-2 | 빅데이터기초 | Python 실습 노트북 1~6, pandas |
 | [`datacomm-py`](datacomm-py) | 26-2 | 데이터통신 | Python 소켓 TCP·UDP 클라이언트/서버 |
@@ -58,4 +58,4 @@ Eclipse에서 File → Import → Existing Projects into Workspace로 이 폴더
 
 ## 원래 저장소
 
-`programming-c`는 `hsu-programming-c` 저장소를 커밋 기록 그대로 옮겨 왔습니다.
+`progbasic-c`는 `hsu-programming-c` 저장소를 커밋 기록 그대로 옮겨 왔습니다.

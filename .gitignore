@@ -9,11 +9,11 @@ __pycache__/
 # Node
 node_modules/
 
-# programming-c: 확장자 없는 파일(컴파일된 실행 파일) 무시
-programming-c/**
-!programming-c/**/
-!programming-c/**/*.*
-programming-c/**/.DS_Store
+# progbasic-c: 확장자 없는 파일(컴파일된 실행 파일) 무시
+progbasic-c/**
+!progbasic-c/**/
+!progbasic-c/**/*.*
+progbasic-c/**/.DS_Store
 
 # webdev-js: 과제 제출용 PDF (학번·이름 포함)
 webdev-js/pdf/
