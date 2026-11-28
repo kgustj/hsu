@@ -15,24 +15,28 @@ int printOpenBox() {
     return 0;
 }
 
-int main(void) {
+void q1() {
     printOpenBox();
-    return 0;
 }
 
-// int funcRange(int start, int end) {
-//     int sum = 0;
-//     for (int i = start; i <= end; i++) {
-//         sum += i;
-//         printf("%d", sum);
-//     }
-//     printf("\n");
-//     return sum;
-// }
+int funcRange(int start, int end) {
+    int sum = 0;
+    for (int i = start; i <= end; i++) {
+        sum += i;
+        printf("%d", sum);
+    }
+    printf("\n");
+    return sum;
+}
 
-// int main() {
-//     int x = 2, y = 5, result;
-//     result = funcRange(x, y);
-//     printf("%d ~ %d : %d\n", x, y, result);
-//     return 0;
-// }
+void q2() {
+    int x = 2, y = 5, result;
+    result = funcRange(x, y);
+    printf("%d ~ %d : %d\n", x, y, result);
+}
+
+int main(void) {
+    // q1();
+    q2();
+    return 0;
+}

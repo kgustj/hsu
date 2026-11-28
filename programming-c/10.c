@@ -5,7 +5,7 @@
 #include <time.h>
 
 // 1
-void func1() {
+void q1() {
     int days[] = {31, 29, 31, 30, 31, 30, 31, 31, 30, 10, 30, 31};
     for (int i = 0; i < 12; i++) {
         printf("%d월은 %d일까지 있습니다.\n", i + 1, days[i]);
@@ -14,7 +14,7 @@ void func1() {
 }
 
 // 2
-void func2() {
+void q2() {
     int x[10];
     srand(time(NULL));
     for (int i = 0; i < 10; i++) {
@@ -37,7 +37,7 @@ int array_equal(int a[], int b[], int size) {
     }
     return 1;
 }
-void func3() {
+void q3() {
     int a[] = {1, 2, 3, 0, 0, 0, 0, 0, 0, 0};
     int b[] = {0, 0, 0, 0, 0, 0, 0, 0, 0, 0};
     int len = sizeof(a) / sizeof(a[0]);
@@ -63,7 +63,7 @@ void array_copy(int a[], int b[], int size) {
         b[i] = a[i];
     }
 }
-void func4() {
+void q4() {
     int a[] = {1, 2, 3, 0, 0, 0, 0, 0, 0, 0};
     int b[] = {0, 0, 0, 0, 0, 0, 0, 0, 0, 0};
     int len = sizeof(a) / sizeof(a[0]);
@@ -81,7 +81,7 @@ void func4() {
 }
 
 // 5
-void func5() {
+void q5() {
     int freq[10] = {0};
     srand(time(NULL));
     // 난수를 100번 생성하여 빈도 기록
@@ -102,7 +102,7 @@ void func5() {
 }
 
 // 6
-void func6() {
+void q6() {
     int check[46] = {0};
     srand(time(NULL));
     printf("로또 번호는 다음과 같습니다.\n");
@@ -119,7 +119,7 @@ void func6() {
 }
 
 // 7
-void func7() {
+void q7() {
     int row = 3, col = 5;
     int table[3][5] = {
         {12, 56, 32, 16, 98},
@@ -144,7 +144,7 @@ void func7() {
 }
 
 // 10
-void func10() {
+void q10() {
     int row = 5, col = 3;
     int table[5][3];
     srand(time(NULL));
@@ -166,7 +166,7 @@ void func10() {
 }
 
 // 12
-void func12() {
+void q12() {
     int inv[100] = {0};
     int loc[10] = {0};
     int x;
@@ -185,14 +185,14 @@ void func12() {
 }
 
 int main(void) {
-    // func1();
-    // func2();
-    // func3();
-    // func4();
-    // func5();
-    // func6();
-    // func7();
-    // func10();
-    func12();
+    // q1();
+    // q2();
+    // q3();
+    // q4();
+    // q5();
+    // q6();
+    // q7();
+    // q10();
+    q12();
     return 0;
 }

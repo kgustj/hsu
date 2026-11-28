@@ -24,7 +24,7 @@ const char *to_string(GENRE type) {
         return "UNKNOWN";
     }
 }
-void func1() {
+void q1() {
     struct book b1 = {"바람과 함께 사라지다", "마가렛 미첼", DRAMA};
     printf("{ %s, %s, %s }\n", b1.title, b1.author, to_string(b1.type));
     printf("\n");
@@ -33,7 +33,7 @@ void func1() {
 int equal_author(struct book b1, struct book b2) {
     return strcmp(b1.author, b2.author) == 0 ? 1 : 0;
 }
-void func2() {
+void q2() {
     struct book b1 = {"노인과 바다", "헤밍웨이", DRAMA};
     struct book b2 = {"누구를 위하여 종을 울리나", "헤밍웨이", DRAMA};
     int res = equal_author(b1, b2);
@@ -51,7 +51,7 @@ struct email {
     char date[100];
     int pri;
 };
-void func3() {
+void q3() {
     struct email e1 = {
         "안부 메일",        "chulsoo@hankuk.ac.kr",
         "hsh@hankuk.ac.kr", "안녕하십니까? 새해 복 많이 받으세요.",
@@ -69,7 +69,7 @@ struct complex {
 struct complex complex_add(struct complex c1, struct complex c2) {
     return (struct complex){c1.real + c2.real, c1.imag + c2.imag};
 }
-void func4() {
+void q4() {
     struct complex c1 = {1.00, 2.00};
     struct complex c2 = {2.00, 3.00};
 
@@ -87,7 +87,7 @@ struct point {
 int equal(struct point p1, struct point p2) {
     return p1.x == p2.x && p1.y == p2.y ? 1 : 0;
 }
-void func5() {
+void q5() {
     struct point p1 = {1, 2};
     struct point p2 = {3, 5};
 
@@ -100,7 +100,7 @@ void func5() {
 int equal2(struct point *p1, struct point *p2) {
     return p1->x == p2->x && p1->y == p2->y ? 1 : 0;
 }
-void func6() {
+void q6() {
     struct point p1 = {1, 2};
     struct point p2 = {3, 5};
     struct point *q1, *q2;
@@ -121,7 +121,7 @@ int quadrant(struct point p) {
     else if (p.x > 0 && p.y < 0) return 4;
     else return 0;
 }
-void func7() {
+void q7() {
     struct point p = {-1, 2};
 
     int res = quadrant(p);
@@ -133,7 +133,7 @@ struct food {
     char name[100];
     int calories;
 };
-void func9() {
+void q9() {
     char name[100];
     int calories, sum, size = 3;
     struct food food_array[3];
@@ -159,7 +159,7 @@ typedef struct employee {
     int number, phone, age;
     char name[100];
 } employee;
-void func10() {
+void q10() {
     int size = 10, count = 0;
     employee emp_array[size];
     srand(time(NULL));
@@ -190,7 +190,7 @@ typedef struct dir {
     char phone[100];
 } dir;
 
-void func11() {
+void q11() {
     int size = 3, count = 0;
     char name[100], home[100], phone[100], search[100];
     dir dir_array[size];
@@ -227,15 +227,15 @@ void func11() {
 }
 
 int main(void) {
-    // func1();
-    // func2();
-    // func3();
-    // func4();
-    // func5();
-    // func6();
-    // func7();
-    // func9();
-    // func10();
-    func11();
+    // q1();
+    // q2();
+    // q3();
+    // q4();
+    // q5();
+    // q6();
+    // q7();
+    // q9();
+    // q10();
+    q11();
     return 0;
 }

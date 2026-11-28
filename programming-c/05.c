@@ -3,8 +3,7 @@
 #include <stdlib.h>
 #include <time.h>
 
-int main(void) {
-    // 1
+void q1() {
     int x11, x12;
     printf("정수를 입력하시오: ");
     scanf("%d", &x11);
@@ -16,8 +15,9 @@ int main(void) {
         printf("약수가 아닙니다.\n");
     }
     printf("\n");
+}
 
-    // 2
+void q2() {
     int x23, x24, x25;
     printf("정수 3개를 입력하시오: ");
     scanf("%d %d %d", &x23, &x24, &x25);
@@ -29,8 +29,9 @@ int main(void) {
         printf("제일 작은 정수는 %d입니다.\n", x25);
     }
     printf("\n");
+}
 
-    // 3
+void q3() {
     int user, com;
     printf("(1:가위 2:바위 3:보) 중에서 하나를 선택하시오: ");
     scanf("%d", &user);
@@ -66,8 +67,9 @@ int main(void) {
         }
     }
     printf("\n");
+}
 
-    // 4
+void q4() {
     int height4, age4;
     printf("키를 입력하시오(cm): ");
     scanf("%d", &height4);
@@ -79,8 +81,9 @@ int main(void) {
         printf("죄송합니다.\n");
     }
     printf("\n");
+}
 
-    // 5
+void q5() {
     int month;
     printf("월 번호를 입력하시오: ");
     scanf("%d", &month);
@@ -125,8 +128,9 @@ int main(void) {
         printf("잘못 입력했습니다.\n");
     }
     printf("\n");
+}
 
-    // 6
+void q6() {
     char x6;
     printf("문자를 입력하시오: ");
     // 입력 버퍼가 없을 떄까지 getchar() 실행
@@ -146,8 +150,9 @@ int main(void) {
         break;
     }
     printf("\n");
+}
 
-    // 7
+void q7() {
     double height, weight, std, brc;
     printf("키와 체중을 입력하시오: ");
     scanf("%lf %lf", &height, &weight);
@@ -162,8 +167,9 @@ int main(void) {
         printf("정상체중입니다.\n");
     }
     printf("\n");
+}
 
-    // 8
+void q8() {
     int hour, age, cost;
     printf("현재 시간과 나이를 입력하시오(시간 나이): ");
     scanf("%d %d", &hour, &age);
@@ -178,8 +184,9 @@ int main(void) {
     }
     printf("요금은 %d원 입니다.\n", cost);
     printf("\n");
+}
 
-    // 9
+void q9() {
     double x9, output;
     printf("x의 값을 입력하시오: ");
     scanf("%lf", &x9);
@@ -190,8 +197,9 @@ int main(void) {
     }
     printf("f(x)의 값은 %.2lf입니다.\n", output);
     printf("\n");
+}
 
-    // 10
+void q10() {
     int x, y;
     printf("x, y좌표를 입력하시오: ");
     scanf("%d %d", &x, &y);
@@ -207,8 +215,9 @@ int main(void) {
         printf("축 또는 원점입니다.\n");
     }
     printf("\n");
+}
 
-    // 11
+void q11() {
     char x111;
     printf("문자를 입력하시오: ");
     // 입력 버퍼가 없을 떄까지 getchar() 실행
@@ -233,8 +242,9 @@ int main(void) {
         break;
     }
     printf("\n");
+}
 
-    // 12
+void q12() {
     int x121, lucky;
     printf("복권 번호를 입력하시오(0에서 99사이): ");
     scanf("%d", &x121);
@@ -252,6 +262,20 @@ int main(void) {
         printf("상금은 없습니다.\n");
     }
     printf("\n");
+}
 
+int main(void) {
+    // q1();
+    // q2();
+    // q3();
+    // q4();
+    // q5();
+    // q6();
+    // q7();
+    // q8();
+    // q9();
+    // q10();
+    // q11();
+    q12();
     return 0;
 }

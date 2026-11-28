@@ -2,7 +2,7 @@
 #include <stdio.h>
 #include <string.h>
 
-void func1() {
+void q1() {
     char str[100];
 
     printf("문자열을 입력하시오: ");
@@ -18,7 +18,7 @@ void func1() {
     printf("\n");
 }
 
-void func2() {
+void q2() {
     char input[100], output[100];
 
     printf("문자열을 입력하시오: ");
@@ -37,7 +37,7 @@ void func2() {
     printf("\n");
 }
 
-void func3() {
+void q3() {
     char input[100], output[100];
 
     printf("문자열을 입력하시오: ");
@@ -59,7 +59,7 @@ void func3() {
     printf("\n");
 }
 
-void func4() {
+void q4() {
     char str[100];
 
     printf("문자열을 입력하시오: ");
@@ -78,7 +78,7 @@ void func4() {
     printf("\n");
 }
 
-void func5() {
+void q5() {
     char str[100];
     int count[26] = {0};
 
@@ -97,7 +97,7 @@ void func5() {
     printf("\n");
 }
 
-void func6() {
+void q6() {
     char str[100];
     int alpha = 0, digit = 0, symbol = 0;
 
@@ -126,7 +126,7 @@ int get_response(char *prompt) {
     return -1;
 }
 
-void func7() {
+void q7() {
     char str[100];
 
     printf("게임을 하시겠습니까: ");
@@ -138,7 +138,7 @@ void func7() {
     else if (res == 0) printf("부정적인 답변입니다.\n");
 }
 
-void func8() {
+void q8() {
     char str[100], *token;
     int count = 0;
 
@@ -156,11 +156,11 @@ void func8() {
     printf("\n");
 }
 
-void func9() {
+void q9() {
     // 모르겠어요..
 }
 
-void func10() {
+void q10() {
     char str[100], word[100];
     int count = 0;
 
@@ -181,7 +181,7 @@ void func10() {
     printf("\n");
 }
 
-void func11() {
+void q11() {
     char str[100];
 
     printf("문자열을 입력하시오: ");
@@ -195,7 +195,7 @@ void func11() {
     printf("\n");
 }
 
-void func12() {
+void q12() {
     char str[100], reverse[100];
 
     printf("문자열을 입력하시오: ");
@@ -218,17 +218,17 @@ void func12() {
 }
 
 int main(void) {
-    // func1();
-    // func2();
-    // func3();
-    // func4();
-    // func5();
-    // func6();
-    // func7();
-    // func8();
-    // func9();
-    // func10();
-    // func11();
-    func12();
+    // q1();
+    // q2();
+    // q3();
+    // q4();
+    // q5();
+    // q6();
+    // q7();
+    // q8();
+    // q9();
+    // q10();
+    // q11();
+    q12();
     return 0;
 }

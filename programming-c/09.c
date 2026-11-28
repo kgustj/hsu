@@ -13,7 +13,7 @@ int absolute(int n) {
 int sign(int n) {
     return n > 0 ? 1 : n < 0 ? -1 : 0;
 }
-int func_8_1() {
+int q8_1() {
     int n;
     printf("정수를 입력하시오: ");
     scanf("%d", &n);
@@ -28,7 +28,7 @@ int func_8_1() {
 int is_multiple(int n, int m) {
     return n % m == 0 ? 1 : 0;
 }
-int func_8_2() {
+int q8_2() {
     int n, m;
     printf("첫 번째 정수를 입력하시오: ");
     scanf("%d", &n);
@@ -44,7 +44,7 @@ int func_8_2() {
 double get_bigger(double a, double b) {
     return a >= b ? a : b;
 }
-int func_8_3() {
+int q8_3() {
     double n, m;
     printf("실수를 입력하시오: ");
     scanf("%lf %lf", &n, &m);
@@ -57,7 +57,7 @@ int func_8_3() {
 int check_alpha(char c) {
     return (c >= 'a' && c <= 'z') ? 1 : 0;
 }
-int func_8_4() {
+int q8_4() {
     char ch;
     printf("문자를 입력하시오: ");
     scanf(" %c", &ch);
@@ -72,7 +72,7 @@ const double PI = 3.14159265;
 double cal_area(double radius) {
     return PI * radius * radius;
 }
-int func_8_5() {
+int q8_5() {
     double n;
     printf("원의 반지름을 입력하시오: ");
     scanf("%lf", &n);
@@ -89,7 +89,7 @@ double get_tax(int income) {
         return 80 + (income - 1000) * 0.1;
     }
 }
-int func_8_8() {
+int q8_8() {
     int n;
     printf("소득을 입력하시오(만원): ");
     scanf("%d", &n);
@@ -103,7 +103,7 @@ int randint() {
 }
 
 // 메인 함수
-int func_8_10() {
+int q8_10() {
     srand(time(NULL));
     for (int i = 0; i < 10; i++) {
         printf("%d ", randint());
@@ -117,7 +117,7 @@ int func_8_10() {
 int dice() {
     return 1 + rand() % (6 - 1 + 1);
 }
-int func_8_11() {
+int q8_11() {
     int u1 = dice();
     int u2 = dice();
     int u3 = dice();
@@ -152,7 +152,7 @@ void withdrawal() {
     scanf("%d", &amount);
     balance -= amount;
 }
-void func_8_16() {
+void q8_16() {
     int menu;
     while (1) {
         printf("********** Welcome to Express ATM **********\n");
@@ -197,7 +197,7 @@ void division() {
     printf("나눗셈은 총 %d번 실행되었습니다.\n", ++count);
     printf("연산 결과: %d\n", x1 / x2);
 }
-void func_9_1(void) {
+void q9_1(void) {
     char c;
     while (1) {
         printf("연산을 입력하시오: ");
@@ -239,7 +239,7 @@ int check() {
         return 0;
     }
 }
-void func_9_3() {
+void q9_3() {
     while (1) {
         int res = check();
         if (res == 1) {
@@ -256,7 +256,7 @@ void func_9_3() {
 int sum(int x) {
     return (x != 1) ? (x + sum(x - 1)) : 1;
 }
-void func_9_6() {
+void q9_6() {
     int x;
     printf("정수를 입력하시오: ");
     scanf("%d", &x);
@@ -270,7 +270,7 @@ void func_9_6() {
 int power(int base, int exp) {
     return (exp != 0) ? (base * power(base, exp - 1)) : 1;
 }
-void func_9_7() {
+void q9_7() {
     int base, exp;
     printf("밑: ");
     scanf("%d", &base);
@@ -290,7 +290,7 @@ void reverse() {
         printf("%c", c);
     }
 }
-void func_9_9() {
+void q9_9() {
     printf("문자열을 입력하시오: ");
     // 입력 버퍼가 없을 떄까지 getchar() 실행
     while (getchar() != '\n')
@@ -307,31 +307,31 @@ int fib(int x) {
     if (x == 1) return 1;
     return fib(x - 2) + fib(x - 1);
 }
-void func_9_11() {
+void q9_11() {
     for (int i = 0; i < 10; i++) {
         printf("fib(%d) = %d\n", i, fib(i));
     }
 };
 
 // 9_12
-void func_9_12(){};
+void q9_12(){};
 
 int main(void) {
-    // func_8_1();
-    // func_8_2();
-    // func_8_3();
-    // func_8_4();
-    // func_8_5();
-    // func_8_8();
-    // func_8_10();
-    // func_8_11();
-    // func_8_16();
-    func_9_1();
-    func_9_3();
-    func_9_6();
-    func_9_7();
-    func_9_9();
-    func_9_11();
-    func_9_12();
+    // q8_1();
+    // q8_2();
+    // q8_3();
+    // q8_4();
+    // q8_5();
+    // q8_8();
+    // q8_10();
+    // q8_11();
+    // q8_16();
+    // q9_1();
+    // q9_3();
+    // q9_6();
+    // q9_7();
+    // q9_9();
+    q9_11();
+    // q9_12();
     return 0;
 }
