@@ -173,13 +173,18 @@ void q8() {
     int hour, age, cost;
     printf("현재 시간과 나이를 입력하시오(시간 나이): ");
     scanf("%d %d", &hour, &age);
+    if (hour < 0 || 24 <= hour) {
+        printf("잘못 입력했습니다.\n");
+        printf("\n");
+        return;
+    }
     if (hour < 17) {
         if ((3 <= age && age <= 12) || 65 <= age) {
             cost = 25000;
         } else {
             cost = 34000;
         }
-    } else if (17 <= hour && hour < 24) {
+    } else {
         cost = 10000;
     }
     printf("요금은 %d원 입니다.\n", cost);

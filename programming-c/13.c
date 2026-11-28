@@ -135,7 +135,7 @@ struct food {
 };
 void q9() {
     char name[100];
-    int calories, sum, size = 3;
+    int calories, sum = 0, size = 3;
     struct food food_array[3];
     for (int i = 0; i < size; i++) {
         printf("음식을 입력하시오: ");
