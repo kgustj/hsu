@@ -13,6 +13,7 @@ node_modules/
 programming-c/**
 !programming-c/**/
 !programming-c/**/*.*
+programming-c/**/.DS_Store
 
 # webdev-js: 과제 제출용 PDF (학번·이름 포함)
 webdev-js/pdf/
