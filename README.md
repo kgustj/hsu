@@ -4,7 +4,7 @@
 
 | 폴더 | 학기 | 과목 | 내용 |
 |---|---|---|---|
-| [`programming-c`](programming-c) | 24-1 | 컴퓨터프로그래밍 | C 실습 코드 |
+| [`programming-c`](programming-c) | 24-1 | 컴퓨터프로그래밍 | C 실습 코드 (주차 폴더 01~13) |
 | [`webdev-js`](webdev-js) | 26-2 | 웹프로그래밍 | 주차별 HTML·CSS·JavaScript 실습 (DOM, 이벤트, 캔버스, 웹 스토리지, Map, Node.js 서버, MySQL) |
 | [`bigdata-py`](bigdata-py) | 26-2 | 빅데이터기초 | Python 실습 노트북 1~6, pandas |
 | [`datacomm-py`](datacomm-py) | 26-2 | 데이터통신 | Python 소켓 TCP·UDP 클라이언트/서버 |
