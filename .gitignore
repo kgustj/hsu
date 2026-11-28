@@ -1,18 +1,14 @@
 # macOS
 .DS_Store
 
-# Python / Jupyter
-__pycache__/
-.ipynb_checkpoints/
-
 # Node
 node_modules/
 
-# progbasic-c: .c 소스와 포맷 설정만 올림 (컴파일 결과물 제외)
+# progbasic-c: .c 소스와 포맷 설정만
 progbasic-c/*
 !progbasic-c/*.c
 !progbasic-c/.clang-format
 
-# oop-java: 빌드 결과물, 교수님 배포 실행 파일(.class)
+# oop-java: 빌드 결과물, 실행 파일
 oop-java/bin/
 oop-java/data/*.class
