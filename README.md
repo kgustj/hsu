@@ -1,19 +1,19 @@
-# hansung-university
+# hsu
 
-한성대학교 수업 실습 모음입니다. 학기와 과목별로 폴더를 나눴습니다. 폴더 이름 앞의 `24-1`은 2024년 1학기를 뜻합니다.
+한성대학교 수업 실습 모음입니다. 과목별로 폴더를 나눴고, 폴더 이름 뒤에 사용 언어를 붙였습니다. 학기는 아래 표에 적었습니다(`24-1`은 2024년 1학기).
 
 | 폴더 | 학기 | 과목 | 내용 |
 |---|---|---|---|
-| [`24-1-programming-c`](24-1-programming-c) | 24-1 | 컴퓨터프로그래밍 | C 실습 코드 |
-| [`26-2-webdev-js`](26-2-webdev-js) | 26-2 | 웹프로그래밍 | 주차별 HTML·CSS·JavaScript 실습 (DOM, 이벤트, 캔버스, 웹 스토리지, Map) |
-| [`26-2-bigdata-py`](26-2-bigdata-py) | 26-2 | 빅데이터기초 | Python 실습 노트북 1~6, pandas |
-| [`26-2-datacomm-py`](26-2-datacomm-py) | 26-2 | 데이터통신 | Python 소켓 TCP·UDP 클라이언트/서버 |
-| [`26-2-oop-java`](26-2-oop-java) | 26-2 | 객체지향언어 | Java 실습 (명품자바 3~12장 예제, 과제) |
+| [`programming-c`](programming-c) | 24-1 | 컴퓨터프로그래밍 | C 실습 코드 |
+| [`webdev-js`](webdev-js) | 26-2 | 웹프로그래밍 | 주차별 HTML·CSS·JavaScript 실습 (DOM, 이벤트, 캔버스, 웹 스토리지, Map, Node.js 서버, MySQL) |
+| [`bigdata-py`](bigdata-py) | 26-2 | 빅데이터기초 | Python 실습 노트북 1~6, pandas |
+| [`datacomm-py`](datacomm-py) | 26-2 | 데이터통신 | Python 소켓 TCP·UDP 클라이언트/서버 |
+| [`oop-java`](oop-java) | 26-2 | 객체지향언어 | Java 실습 (명품자바 3~12장 예제, 과제) |
 
 ## 웹프로그래밍 폴더 구조
 
 ```
-26-2-webdev-js/
+webdev-js/
 ├─ tree.jpg          여러 주차가 같이 쓰는 이미지
 ├─ 1-html/           HTML·CSS 기초
 ├─ 2-jsbasic/        JavaScript 기초 (카운터, 반복문, 계산)
@@ -28,12 +28,12 @@
 └─ 12-database/      Express + MySQL 회원, 게시판 (저장, 목록)
 ```
 
-HTML 파일을 브라우저로 열면 바로 확인할 수 있습니다. `10-server`, `11-router`, `12-database`는 해당 폴더에서 `npm install` 후 `node server.js`, `node user.js`(또는 `node board.js`)로 실행합니다. `12-database`는 MySQL에 `webdev` 데이터베이스와 `board`, `user` 테이블이 있어야 합니다. 과제 제출용 PDF(`26-2-webdev-js/pdf/`)는 올리지 않습니다.
+HTML 파일을 브라우저로 열면 바로 확인할 수 있습니다. `10-server`, `11-router`, `12-database`는 해당 폴더에서 `npm install` 후 `node server.js`, `node user.js`(또는 `node board.js`)로 실행합니다. `12-database`는 MySQL에 `webdev` 데이터베이스와 `board`, `user` 테이블이 있어야 합니다. 과제 제출용 PDF(`webdev-js/pdf/`)는 올리지 않습니다.
 
 ## 객체지향언어 폴더 구조
 
 ```
-26-2-oop-java/
+oop-java/
 ├─ src/
 │  ├─ ch03_looparray/    반복문, 배열, 예외 처리
 │  ├─ ch04_class/        클래스와 객체, static
@@ -54,4 +54,4 @@ Eclipse에서 File → Import → Existing Projects into Workspace로 이 폴더
 
 ## 원래 저장소
 
-`24-1-programming-c`는 `hsu-programming-c` 저장소를 커밋 기록 그대로 옮겨 왔습니다.
+`programming-c`는 `hsu-programming-c` 저장소를 커밋 기록 그대로 옮겨 왔습니다.

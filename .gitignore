@@ -9,20 +9,20 @@ __pycache__/
 # Node
 node_modules/
 
-# 24-1-programming-c: 확장자 없는 파일(컴파일된 실행 파일) 무시
-24-1-programming-c/**
-!24-1-programming-c/**/
-!24-1-programming-c/**/*.*
+# programming-c: 확장자 없는 파일(컴파일된 실행 파일) 무시
+programming-c/**
+!programming-c/**/
+!programming-c/**/*.*
 
-# 26-2-bigdata-py: 실습 데이터 CSV
-26-2-bigdata-py/*.csv
+# bigdata-py: 실습 데이터 CSV
+bigdata-py/*.csv
 
-# 26-2-webdev-js: 과제 제출용 PDF (학번·이름 포함)
-26-2-webdev-js/pdf/
+# webdev-js: 과제 제출용 PDF (학번·이름 포함)
+webdev-js/pdf/
 
-# 26-2-oop-java: Eclipse 빌드 결과물, 교수님 배포 실행 파일(.class)
-26-2-oop-java/bin/
-26-2-oop-java/data/*.class
+# oop-java: Eclipse 빌드 결과물, 교수님 배포 실행 파일(.class)
+oop-java/bin/
+oop-java/data/*.class
 
 # Eclipse 작업 공간 설정 (이 폴더를 Eclipse workspace로 사용)
 .metadata/
