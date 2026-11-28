@@ -316,6 +316,41 @@ void q9_11() {
 // 9_12
 void q9_12() {};
 
+int count = 3;
+int printOpenBox() {
+    printf("종이 상자를 엽니다. %d\n", count);
+    count -= 1;
+
+    if (count == 0) {
+        printf("+++ 반지를 넣고 반환합니다. ^---^ +++\n");
+        return 0;
+    }
+
+    printOpenBox();
+    printf("종이 상자를 닫습니다.\n");
+    return 0;
+}
+
+void off1() {
+    printOpenBox();
+}
+
+int funcRange(int start, int end) {
+    int sum = 0;
+    for (int i = start; i <= end; i++) {
+        sum += i;
+        printf("%d", sum);
+    }
+    printf("\n");
+    return sum;
+}
+
+void off2() {
+    int x = 2, y = 5, result;
+    result = funcRange(x, y);
+    printf("%d ~ %d : %d\n", x, y, result);
+}
+
 int main(void) {
     // q8_1();
     // q8_2();
@@ -331,7 +366,9 @@ int main(void) {
     // q9_6();
     // q9_7();
     // q9_9();
-    q9_11();
+    // q9_11();
     // q9_12();
+    // off1();
+    off2();
     return 0;
 }
