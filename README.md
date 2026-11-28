@@ -32,7 +32,7 @@ webdev-js/            폴더 번호는 수업 주차 (8주차 없음)
 └─ 12/               Express + MySQL 회원, 게시판 (저장, 목록)
 ```
 
-HTML 파일을 브라우저로 열면 바로 확인할 수 있습니다. `10`, `11`, `12`는 해당 폴더에서 `npm install` 후 `node *.js`로 실행합니다. `12`는 MySQL에 `webdev` 데이터베이스와 `board`, `user` 테이블이 있어야 합니다. 과제 제출용 PDF(`webdev-js/pdf/`)는 올리지 않습니다.
+HTML 파일을 브라우저로 열면 바로 확인할 수 있습니다. `10`, `11`, `12`는 해당 폴더에서 `npm install` 후 `node *.js`로 실행합니다. `12`는 MySQL에 `webdev` 데이터베이스와 `board`, `user` 테이블이 있어야 합니다.
 
 ## 객체지향언어 폴더 구조
 
