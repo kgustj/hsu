@@ -13,22 +13,22 @@
 ## 웹프로그래밍 폴더 구조
 
 ```
-webdev-js/
+webdev-js/            폴더 번호는 수업 주차 (8주차 없음)
 ├─ tree.jpg          여러 주차가 같이 쓰는 이미지
-├─ 1-html/           HTML·CSS 기초
-├─ 2-jsbasic/        JavaScript 기초 (카운터, 반복문, 계산)
-├─ 3-function/       함수·객체 (시계, 식물 키우기)
-├─ 4-dom/            DOM 선택·생성·삭제
-├─ 5-events/         마우스 휠, 키보드 이벤트
-├─ 6-canvas/         캔버스 그리기, 타이머
-├─ 7-webstorage/     쿠키, localStorage, Web Worker
-├─ 9-map/            DOM 탐색, Map 객체
-├─ 10-server/        Node.js 서버 (http, Express)
-├─ 11-router/        Express 라우팅 (query, params, body)
-└─ 12-database/      Express + MySQL 회원, 게시판 (저장, 목록)
+├─ 01/               HTML·CSS 기초
+├─ 02/               JavaScript 기초 (카운터, 반복문, 계산)
+├─ 03/               함수·객체 (시계, 식물 키우기)
+├─ 04/               DOM 선택·생성·삭제
+├─ 05/               마우스 휠, 키보드 이벤트
+├─ 06/               캔버스 그리기, 타이머
+├─ 07/               쿠키, localStorage, Web Worker
+├─ 09/               DOM 탐색, Map 객체
+├─ 10/               Node.js 서버 (http, Express)
+├─ 11/               Express 라우팅 (query, params, body)
+└─ 12/               Express + MySQL 회원, 게시판 (저장, 목록)
 ```
 
-HTML 파일을 브라우저로 열면 바로 확인할 수 있습니다. `10-server`, `11-router`, `12-database`는 해당 폴더에서 `npm install` 후 `node server.js`, `node user.js`(또는 `node board.js`)로 실행합니다. `12-database`는 MySQL에 `webdev` 데이터베이스와 `board`, `user` 테이블이 있어야 합니다. 과제 제출용 PDF(`webdev-js/pdf/`)는 올리지 않습니다.
+HTML 파일을 브라우저로 열면 바로 확인할 수 있습니다. `10`, `11`, `12`는 해당 폴더에서 `npm install` 후 `node server.js`, `node user.js`(또는 `node board.js`)로 실행합니다. `12`는 MySQL에 `webdev` 데이터베이스와 `board`, `user` 테이블이 있어야 합니다. 과제 제출용 PDF(`webdev-js/pdf/`)는 올리지 않습니다.
 
 ## 객체지향언어 폴더 구조
 
