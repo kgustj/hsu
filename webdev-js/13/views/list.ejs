@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8" />
+        <title>굿즈 목록</title>
+        <style>
+            table {
+                border-collapse: collapse;
+            }
+            th,
+            td {
+                border: 1px solid;
+                padding: 5px;
+            }
+        </style>
+    </head>
+    <body>
+        <h3>굿즈 목록</h3>
+        <p><a href="/goods/new">등록</a> | <a href="/goods/search">검색</a></p>
+        <table>
+            <thead>
+                <tr>
+                    <th>번호</th>
+                    <th>제품명</th>
+                    <th>가격</th>
+                    <th>수량</th>
+                    <th>삭제</th>
+                </tr>
+            </thead>
+            <tbody>
+                <% data.forEach((el) => { %>
+                <tr>
+                    <td><%= el.goods_no %></td>
+                    <td><%= el.goods %></td>
+                    <td><%= el.price %></td>
+                    <td><%= el.quantity %></td>
+                    <td><button data-goods_no="<%= el.goods_no %>" class="delete-btn">삭제</button></td>
+                </tr>
+                <% }) %>
+            </tbody>
+        </table>
+        <script>
+            document.addEventListener("click", (e) => {
+                if (e.target.classList.contains("delete-btn")) {
+                    const { goods_no } = e.target.dataset;
+                    if (confirm("정말 삭제하시겠습니까?")) {
+                        fetch("/goods/delete/" + goods_no, { method: "POST" })
+                            .then((res) => {
+                                if (!res.ok) throw new Error();
+                                alert("✅ 삭제되었습니다");
+                                location.href = "/goods";
+                            })
+                            .catch(() => alert("❌ 삭제 실패"));
+                    }
+                }
+            });
+        </script>
+    </body>
+</html>

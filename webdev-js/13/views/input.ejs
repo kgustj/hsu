@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8" />
+        <title>굿즈 등록</title>
+    </head>
+    <body>
+        <h3>굿즈 등록</h3>
+        <form action="/goods" method="post">
+            <table>
+                <tr>
+                    <th>품명</th>
+                    <td><input type="text" name="goods" required /></td>
+                </tr>
+                <tr>
+                    <th>가격</th>
+                    <td><input type="number" name="price" required /></td>
+                </tr>
+                <tr>
+                    <th>수량</th>
+                    <td><input type="number" name="quantity" required /></td>
+                </tr>
+                <tr>
+                    <th></th>
+                    <td>
+                        <input type="submit" value="저장" />
+                        <input type="button" value="취소" onclick="history.back()" />
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </body>
+</html>
