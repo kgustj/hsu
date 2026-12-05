@@ -125,31 +125,35 @@ public class Report7 extends JFrame {
 			super.paintComponent(g); // 배경을 먼저 지움
 			Graphics2D g2 = (Graphics2D) g;
 			g2.setColor(Color.BLACK);
+			// 항상 그려지는 부분: 얼굴, 밧줄, 윗막대, 기둥, 받침대
+			g2.drawOval(60, 80, 20, 20); // 얼굴
+			g2.drawLine(70, 60, 70, 80); // 밧줄
+			g2.drawLine(70, 60, 130, 60); // 윗막대
+			g2.drawLine(130, 60, 130, 170); // 기둥
+			g2.drawLine(60, 170, 160, 170); // 받침대
 
-			g2.drawOval(60, 80, 20, 20); // 얼굴 (원은 지워지지 않음)
-
-			// fall-through
+			// fall-through: 몸 부위는 절반씩 2개, 총 10개
 			switch (lineCount) {
 			case 10:
-				g2.drawLine(70, 130, 85, 150); // 오른 다리
+				g2.drawLine(78, 140, 85, 150); // 오른 다리 (끝쪽 절반)
 			case 9:
-				g2.drawLine(70, 130, 55, 150); // 왼 다리
+				g2.drawLine(70, 130, 78, 140); // 오른 다리 (몸쪽 절반)
 			case 8:
-				g2.drawLine(70, 110, 90, 110); // 오른팔
+				g2.drawLine(62, 140, 55, 150); // 왼 다리 (끝쪽 절반)
 			case 7:
-				g2.drawLine(50, 110, 70, 110); // 왼팔
+				g2.drawLine(70, 130, 62, 140); // 왼 다리 (몸쪽 절반)
 			case 6:
-				g2.drawLine(70, 110, 70, 130); // 몸통 아래
+				g2.drawLine(80, 110, 90, 110); // 오른팔 (끝쪽 절반)
 			case 5:
-				g2.drawLine(70, 100, 70, 110); // 몸통 위
+				g2.drawLine(70, 110, 80, 110); // 오른팔 (몸쪽 절반)
 			case 4:
-				g2.drawLine(70, 60, 70, 80); // 밧줄
+				g2.drawLine(50, 110, 60, 110); // 왼팔 (끝쪽 절반)
 			case 3:
-				g2.drawLine(70, 60, 130, 60); // 윗막대
+				g2.drawLine(60, 110, 70, 110); // 왼팔 (몸쪽 절반)
 			case 2:
-				g2.drawLine(130, 60, 130, 170); // 기둥
+				g2.drawLine(70, 115, 70, 130); // 몸통 (아래 절반)
 			case 1:
-				g2.drawLine(60, 170, 160, 170); // 받침대
+				g2.drawLine(70, 100, 70, 115); // 몸통 (위 절반)
 			}
 		}
 	}
