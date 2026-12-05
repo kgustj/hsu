@@ -4,12 +4,54 @@
         <meta charset="UTF-8" />
         <title>굿즈 관리 시스템</title>
         <style>
+            body {
+                margin: 0;
+                height: 2000px;
+            }
+            header {
+                width: 1000px;
+                height: 100px;
+                margin: 0 auto;
+                background-color: #efffe2;
+            }
             div {
+                width: 1000px;
+                height: 500px;
+                margin: 0 auto;
+            }
+            nav {
+                width: 200px;
+                height: 100%;
+                float: left;
+                background-color: rgba(255, 200, 0, 0.21);
+            }
+            section {
+                width: 650px;
+                height: 100%;
+                float: left;
+                background-color: white;
+            }
+            aside {
+                width: 150px;
+                height: 100%;
+                float: left;
+                background-color: rgb(247, 246, 246);
+            }
+            footer {
+                width: 1000px;
+                height: 100px;
+                background-color: rgba(237, 237, 237, 0.205);
+                clear: both;
+                margin: 0 auto;
                 display: flex;
             }
             iframe {
-                width: 600px;
-                height: 500px;
+                width: 100%;
+                height: 100%;
+                border: none;
+            }
+            a {
+                text-decoration: none;
             }
         </style>
     </head>
@@ -17,11 +59,12 @@
         <header><%- include("./header.ejs") %></header>
         <div>
             <nav>
-                <p><a href="/goods" target="section">굿즈 목록</a></p>
-                <p><a href="/goods/new" target="section">굿즈 등록</a></p>
-                <p><a href="/goods/search" target="section">굿즈 검색</a></p>
+                <p><a href="/goods" target="section">&nbsp; 굿즈 목록</a></p>
+                <p><a href="/goods/new" target="section">&nbsp; 굿즈 등록</a></p>
+                <p><a href="/goods/search" target="section">&nbsp; 굿즈 검색</a></p>
             </nav>
-            <iframe src="/goods" name="section"></iframe>
+            <section><iframe src="/goods" name="section"></iframe></section>
+            <aside>aside</aside>
         </div>
         <footer><%- include("./footer.ejs") %></footer>
     </body>

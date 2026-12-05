@@ -3,27 +3,44 @@
     <head>
         <meta charset="UTF-8" />
         <title>굿즈 등록</title>
+        <style>
+            table {
+                border: 1px solid lightgreen;
+                text-align: center;
+                border-collapse: collapse;
+            }
+            th {
+                height: 30px;
+                background-color: lightgreen;
+                border: 1px solid lightgreen;
+            }
+            td {
+                text-align: center;
+                height: 30px;
+                padding: 5px 50px 5px 30px;
+            }
+        </style>
     </head>
     <body>
         <h3>굿즈 등록</h3>
         <form action="/goods" method="post">
             <table>
                 <tr>
-                    <th>품명</th>
-                    <td><input type="text" name="goods" required /></td>
+                    <th>데이터 입력</th>
                 </tr>
                 <tr>
-                    <th>가격</th>
-                    <td><input type="number" name="price" required /></td>
+                    <td>품명: <input type="text" name="goods" required /></td>
                 </tr>
                 <tr>
-                    <th>수량</th>
-                    <td><input type="number" name="quantity" required /></td>
+                    <td>가격: <input type="number" name="price" required /></td>
                 </tr>
                 <tr>
-                    <th></th>
+                    <td>수량: <input type="number" name="quantity" required /></td>
+                </tr>
+                <tr>
                     <td>
                         <input type="submit" value="저장" />
+                        &nbsp;&nbsp;&nbsp;
                         <input type="button" value="취소" onclick="history.back()" />
                     </td>
                 </tr>

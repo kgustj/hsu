@@ -4,19 +4,26 @@
         <meta charset="UTF-8" />
         <title>굿즈 목록</title>
         <style>
-            table {
-                border-collapse: collapse;
-            }
+            table,
             th,
             td {
-                border: 1px solid;
+                border: 1px solid lightgray;
+                text-align: center;
+                border-collapse: collapse;
                 padding: 5px;
+            }
+
+            th {
+                background-color: lightgreen;
+            }
+
+            table {
+                width: 500px;
             }
         </style>
     </head>
     <body>
         <h3>굿즈 목록</h3>
-        <p><a href="/goods/new">등록</a> | <a href="/goods/search">검색</a></p>
         <table>
             <thead>
                 <tr>
