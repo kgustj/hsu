@@ -77,7 +77,12 @@ app.post("/goods/delete/:goods_no", (req, res) => {
             console.log("❌ 삭제 오류: " + err.message);
             return res.status(500).send("삭제 실패");
         }
-        return res.send("OK");
+        return res.send(`
+            <script>
+                alert("✅ 삭제되었습니다");
+                location.href = "/goods";
+            </script>
+        `);
     });
 });
 
