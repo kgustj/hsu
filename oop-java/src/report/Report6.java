@@ -343,157 +343,158 @@ public class Report6 extends JFrame {
 	}
 }
 
-// 수식 계산 담당 (중위식 -> 후위식 -> 계산)
-class PostfixCalculator {
+// 아래 클래스는 Final3.java 의 PostfixCalculator, CalcStack 을 같이 씀 (이름이 겹쳐서 주석 처리)
+//// 수식 계산 담당 (중위식 -> 후위식 -> 계산)
+//class PostfixCalculator {
 
-	// 잘못된 수식이면 예외 발생 -> 화면 쪽에서 처리
-	public double calculate(String formula) {
-		String exp = toCalcFormula(formula);
-		String post = toPostfix(exp + "=");
-		return evalPostfix(post);
-	}
+//	// 잘못된 수식이면 예외 발생 -> 화면 쪽에서 처리
+//	public double calculate(String formula) {
+//		String exp = toCalcFormula(formula);
+//		String post = toPostfix(exp + "=");
+//		return evalPostfix(post);
+//	}
 
-	// ×÷ -> */ 변환
-	private String toCalcFormula(String formula) {
-		String exp = formula.replace("×", "*");
-		return exp.replace("÷", "/");
-	}
+//	// ×÷ -> */ 변환
+//	private String toCalcFormula(String formula) {
+//		String exp = formula.replace("×", "*");
+//		return exp.replace("÷", "/");
+//	}
 
-	// 숫자 토큰인지 확인 (2.5, .5 포함)
-	private boolean isNumber(char c) {
-		return (c >= '0' && c <= '9') || c == '.';
-	}
+//	// 숫자 토큰인지 확인 (2.5, .5 포함)
+//	private boolean isNumber(char c) {
+//		return (c >= '0' && c <= '9') || c == '.';
+//	}
 
-	// PIS: In Stack 의 우선순위
-	private int PIS(String op) {
-		if (op == null) {
-			return -1; // 스택이 비어 있음
-		}
-		return switch (op.charAt(0)) {
-		case '*', '/', '~' -> 2;
-		case '+', '-' -> 1;
-		default -> 0; // '('
-		};
-	}
+//	// PIS: In Stack 의 우선순위
+//	private int PIS(String op) {
+//		if (op == null) {
+//			return -1; // 스택이 비어 있음
+//		}
+//		return switch (op.charAt(0)) {
+//		case '*', '/', '~' -> 2;
+//		case '+', '-' -> 1;
+//		default -> 0; // '('
+//		};
+//	}
 
-	// PIE: In Expression 의 우선순위
-	private int PIE(String op) {
-		return switch (op.charAt(0)) {
-		case '(' -> 3;
-		case '*', '/' -> 2;
-		default -> 1; // '+', '-'
-		};
-	}
+//	// PIE: In Expression 의 우선순위
+//	private int PIE(String op) {
+//		return switch (op.charAt(0)) {
+//		case '(' -> 3;
+//		case '*', '/' -> 2;
+//		default -> 1; // '+', '-'
+//		};
+//	}
 
-	// 중위식 -> 후위식
-	private String toPostfix(String exp) {
-		CalcStack<String> stack = new CalcStack<>();
-		StringTokenizer st = new StringTokenizer(exp, "()+-*/=", true);
-		String result = "";
-		boolean expectNumber = true; // 다음에 숫자가 올 차례인지
-		boolean negative = false; // 음수 부호가 붙었는지
+//	// 중위식 -> 후위식
+//	private String toPostfix(String exp) {
+//		CalcStack<String> stack = new CalcStack<>();
+//		StringTokenizer st = new StringTokenizer(exp, "()+-*/=", true);
+//		String result = "";
+//		boolean expectNumber = true; // 다음에 숫자가 올 차례인지
+//		boolean negative = false; // 음수 부호가 붙었는지
 
-		while (true) {
-			String token = st.nextToken();
-			char c = token.charAt(0);
+//		while (true) {
+//			String token = st.nextToken();
+//			char c = token.charAt(0);
 
-			if (c == '-' && expectNumber) {
-				negative = true; // -5, 5×-3 의 - 는 빼기가 아니라 음수 부호
-			} else if (c == '(' && negative) {
-				stack.push("~"); // -( 는 괄호 계산 결과의 부호를 바꿈 (~ = 부호 바꾸기)
-				stack.push(token);
-				negative = false;
-			} else if (isNumber(c)) {
-				if (negative) {
-					token = "-" + token;
-					negative = false;
-				}
-				result = result + token + " ";
-				expectNumber = false;
-			} else if (c == ')') {
-				while (stack.peek().charAt(0) != '(') {
-					result = result + stack.pop() + " ";
-				}
-				stack.pop(); // '(' 버리기
-			} else if (c == '=') {
-				while (stack.peek() != null) {
-					result = result + stack.pop() + " ";
-				}
-				break;
-			} else {
-				while (PIS(stack.peek()) >= PIE(token)) {
-					result = result + stack.pop() + " ";
-				}
-				stack.push(token);
-				expectNumber = true;
-			}
-		}
-		return result + "=";
-	}
+//			if (c == '-' && expectNumber) {
+//				negative = true; // -5, 5×-3 의 - 는 빼기가 아니라 음수 부호
+//			} else if (c == '(' && negative) {
+//				stack.push("~"); // -( 는 괄호 계산 결과의 부호를 바꿈 (~ = 부호 바꾸기)
+//				stack.push(token);
+//				negative = false;
+//			} else if (isNumber(c)) {
+//				if (negative) {
+//					token = "-" + token;
+//					negative = false;
+//				}
+//				result = result + token + " ";
+//				expectNumber = false;
+//			} else if (c == ')') {
+//				while (stack.peek().charAt(0) != '(') {
+//					result = result + stack.pop() + " ";
+//				}
+//				stack.pop(); // '(' 버리기
+//			} else if (c == '=') {
+//				while (stack.peek() != null) {
+//					result = result + stack.pop() + " ";
+//				}
+//				break;
+//			} else {
+//				while (PIS(stack.peek()) >= PIE(token)) {
+//					result = result + stack.pop() + " ";
+//				}
+//				stack.push(token);
+//				expectNumber = true;
+//			}
+//		}
+//		return result + "=";
+//	}
 
-	// 후위식 계산
-	private double evalPostfix(String exp) {
-		CalcStack<Double> stack = new CalcStack<>();
-		StringTokenizer st = new StringTokenizer(exp, " ");
+//	// 후위식 계산
+//	private double evalPostfix(String exp) {
+//		CalcStack<Double> stack = new CalcStack<>();
+//		StringTokenizer st = new StringTokenizer(exp, " ");
 
-		while (true) {
-			String token = st.nextToken();
-			char c = token.charAt(0);
+//		while (true) {
+//			String token = st.nextToken();
+//			char c = token.charAt(0);
 
-			if (isNumber(c) || token.length() > 1) { // -3 처럼 두 글자 이상이면 음수
-				stack.push(Double.parseDouble(token));
-			} else if (c == '=') {
-				return stack.pop();
-			} else if (c == '~') {
-				stack.push(-stack.pop()); // 부호 바꾸기
-			} else {
-				double b = stack.pop(); // 나중에 들어간 값이 오른쪽 피연산자
-				double a = stack.pop();
-				stack.push(operate(a, b, c));
-			}
-		}
-	}
+//			if (isNumber(c) || token.length() > 1) { // -3 처럼 두 글자 이상이면 음수
+//				stack.push(Double.parseDouble(token));
+//			} else if (c == '=') {
+//				return stack.pop();
+//			} else if (c == '~') {
+//				stack.push(-stack.pop()); // 부호 바꾸기
+//			} else {
+//				double b = stack.pop(); // 나중에 들어간 값이 오른쪽 피연산자
+//				double a = stack.pop();
+//				stack.push(operate(a, b, c));
+//			}
+//		}
+//	}
 
-	// 연산자 하나 계산
-	private double operate(double a, double b, char op) {
-		return switch (op) {
-		case '+' -> a + b;
-		case '-' -> a - b;
-		case '*' -> a * b;
-		case '/' -> a / b;
-		default -> 0; // + - * / 말고는 들어올 일 없음
-		};
-	}
-}
+//	// 연산자 하나 계산
+//	private double operate(double a, double b, char op) {
+//		return switch (op) {
+//		case '+' -> a + b;
+//		case '-' -> a - b;
+//		case '*' -> a * b;
+//		case '/' -> a / b;
+//		default -> 0; // + - * / 말고는 들어올 일 없음
+//		};
+//	}
+//}
 
-// 계산기에서 쓰는 제네릭 스택
-class CalcStack<T> {
-	private int tos = 0; // 다음에 넣을 위치
-	private Object[] stck = new Object[100];
+//// 계산기에서 쓰는 제네릭 스택
+//class CalcStack<T> {
+//	private int tos = 0; // 다음에 넣을 위치
+//	private Object[] stck = new Object[100];
 
-	public void push(T item) {
-		if (tos == 100) {
-			return;
-		}
-		stck[tos] = item;
-		tos++;
-	}
+//	public void push(T item) {
+//		if (tos == 100) {
+//			return;
+//		}
+//		stck[tos] = item;
+//		tos++;
+//	}
 
-	@SuppressWarnings("unchecked")
-	public T pop() {
-		if (tos == 0) {
-			return null;
-		}
-		tos--;
-		return (T) stck[tos];
-	}
+//	@SuppressWarnings("unchecked")
+//	public T pop() {
+//		if (tos == 0) {
+//			return null;
+//		}
+//		tos--;
+//		return (T) stck[tos];
+//	}
 
-	// 맨 위 값 확인만 하고 꺼내지는 않음
-	@SuppressWarnings("unchecked")
-	public T peek() {
-		if (tos == 0) {
-			return null;
-		}
-		return (T) stck[tos - 1];
-	}
-}
+//	// 맨 위 값 확인만 하고 꺼내지는 않음
+//	@SuppressWarnings("unchecked")
+//	public T peek() {
+//		if (tos == 0) {
+//			return null;
+//		}
+//		return (T) stck[tos - 1];
+//	}
+//}
