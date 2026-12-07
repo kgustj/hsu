@@ -14,11 +14,11 @@ import javax.swing.JLabel;
 public class ComboActionEx extends JFrame {
 	private static final long serialVersionUID = 1L;
 
-	private String[] fruits = {"apple", "banana", "kiwi", "mango"};
-	private ImageIcon[] images = {new ImageIcon("images/apple.jpg"), new ImageIcon("images/banana.jpg"),
-			new ImageIcon("images/kiwi.jpg"), new ImageIcon("images/mango.jpg")};
+	private String[] fruits = { "apple", "banana", "kiwi", "mango" };
+	private ImageIcon[] images = { new ImageIcon("images/apple.jpg"), new ImageIcon("images/banana.jpg"),
+			new ImageIcon("images/kiwi.jpg"), new ImageIcon("images/mango.jpg") };
 	private JComboBox<String> strCombo = new JComboBox<String>(fruits);
-	private int[] prices = {100, 200, 300, 400};
+	private int[] prices = { 100, 200, 300, 400 };
 	private JLabel imgLabel = new JLabel(images[0]);
 	private JLabel priceLabel = new JLabel(fruits[0] + " " + prices[0] + "원");
 

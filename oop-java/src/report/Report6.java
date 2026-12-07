@@ -25,7 +25,7 @@ public class Report6 extends JFrame {
 	private String[] buttonNames = { "⌫", "(", ")", "÷", "7", "8", "9", "×", "4", "5", "6", "-", "1", "2", "3", "+",
 			"AC", "0", ".", "=" };
 
-	private PostfixCalculator calculator = new PostfixCalculator();
+	private transient PostfixCalculator calculator = new PostfixCalculator();
 	private JLabel formulaLabel = new JLabel(" "); // 위쪽 작은 글씨: 계산하기 전 수식
 	private JLabel display = new JLabel("0"); // 아래쪽 큰 글씨: 입력 중인 수식, 결과
 	private boolean justCalculated = false; // 방금 = 눌러서 결과가 떠 있는 상태인지

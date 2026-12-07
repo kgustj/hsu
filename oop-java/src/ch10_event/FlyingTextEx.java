@@ -45,18 +45,18 @@ public class FlyingTextEx extends JFrame {
 			int keyCode = e.getKeyCode();
 
 			switch (keyCode) {
-				case KeyEvent.VK_UP :
-					la.setLocation(la.getX(), la.getY() - FLYING_UNIT);
-					break;
-				case KeyEvent.VK_DOWN :
-					la.setLocation(la.getX(), la.getY() + FLYING_UNIT);
-					break;
-				case KeyEvent.VK_LEFT :
-					la.setLocation(la.getX() - FLYING_UNIT, la.getY());
-					break;
-				case KeyEvent.VK_RIGHT :
-					la.setLocation(la.getX() + FLYING_UNIT, la.getY());
-					break;
+			case KeyEvent.VK_UP:
+				la.setLocation(la.getX(), la.getY() - FLYING_UNIT);
+				break;
+			case KeyEvent.VK_DOWN:
+				la.setLocation(la.getX(), la.getY() + FLYING_UNIT);
+				break;
+			case KeyEvent.VK_LEFT:
+				la.setLocation(la.getX() - FLYING_UNIT, la.getY());
+				break;
+			case KeyEvent.VK_RIGHT:
+				la.setLocation(la.getX() + FLYING_UNIT, la.getY());
+				break;
 			}
 		}
 	}

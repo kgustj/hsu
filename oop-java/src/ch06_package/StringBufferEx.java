@@ -26,6 +26,7 @@ public class StringBufferEx {
 		int cap = sb.capacity();
 
 		System.out.println(len);
-		System.out.println(cap);;
+		System.out.println(cap);
+		;
 	}
 }

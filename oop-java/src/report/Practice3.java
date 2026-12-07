@@ -16,6 +16,8 @@ import javax.swing.JLabel;
 import javax.swing.JPanel;
 
 public class Practice3 extends JFrame implements ActionListener {
+	private static final long serialVersionUID = 1L;
+
 	String[] words = new String[201];
 	int[] checked = new int[201]; // 나왔던 단어 체크하는 배열
 	int word_length; // 단어의 길이

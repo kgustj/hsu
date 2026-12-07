@@ -9,9 +9,9 @@ import javax.swing.JFrame;
 public class ComboBoxEx extends JFrame {
 	private static final long serialVersionUID = 1L;
 
-	private String[] fruits = {"apple", "banana", "kiwi", "mango", "pear", "peach", "berry", "strawberry",
-			"blackberry"};
-	private String[] names = {"kitae", "jaemoon", "hyosoo", "namyun"};
+	private String[] fruits = { "apple", "banana", "kiwi", "mango", "pear", "peach", "berry", "strawberry",
+			"blackberry" };
+	private String[] names = { "kitae", "jaemoon", "hyosoo", "namyun" };
 
 	public ComboBoxEx() {
 		setTitle("콤보박스 만들기 예제");

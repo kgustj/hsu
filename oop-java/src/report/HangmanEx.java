@@ -738,7 +738,8 @@ public class HangmanEx extends JFrame implements ActionListener {
 	public void wordSelect() {
 		double sel_num = Math.random() * 201;// 0~200.xx
 		int selection = (int) Math.floor(sel_num); // 0~200
-		while (true) { /* 이미 선택된 단어가 다시 선택되는 경우는 배제해야 함 */ // 나왔던 단어가 또 나오면 안됨
+		while (true) { /* 이미 선택된 단어가 다시 선택되는 경우는 배제해야 함 */
+			// 나왔던 단어가 또 나오면 안됨
 			if (checked[selection] == 0) { // 아직 뽑힌 단어가 아니라면 0
 				checked[selection] = 1; // 뽑힌 단어로 표시
 				break;
@@ -883,7 +884,8 @@ public class HangmanEx extends JFrame implements ActionListener {
 		}
 
 		if (word_length == 6) {
-			if (word2[0] != "_" && word2[1] != "_" && word2[2] != "_" && word2[3] != "_" && word2[4] != "_" && word2[5] != "_") {
+			if (word2[0] != "_" && word2[1] != "_" && word2[2] != "_" && word2[3] != "_" && word2[4] != "_"
+					&& word2[5] != "_") {
 				// 단어 추정 성공
 				a.setEnabled(false);
 				b.setEnabled(false);
@@ -929,7 +931,8 @@ public class HangmanEx extends JFrame implements ActionListener {
 		}
 
 		if (word_length == 7) {
-			if (word2[0] != "_" && word2[1] != "_" && word2[2] != "_" && word2[3] != "_" && word2[4] != "_" && word2[5] != "_" && word2[6] != "_") {
+			if (word2[0] != "_" && word2[1] != "_" && word2[2] != "_" && word2[3] != "_" && word2[4] != "_"
+					&& word2[5] != "_" && word2[6] != "_") {
 				// 단어 추정 성공
 				a.setEnabled(false);
 				b.setEnabled(false);
@@ -975,7 +978,8 @@ public class HangmanEx extends JFrame implements ActionListener {
 		}
 
 		if (word_length == 8) {
-			if (word2[0] != "_" && word2[1] != "_" && word2[2] != "_" && word2[3] != "_" && word2[4] != "_" && word2[5] != "_" && word2[6] != "_" && word2[7] != "_") {
+			if (word2[0] != "_" && word2[1] != "_" && word2[2] != "_" && word2[3] != "_" && word2[4] != "_"
+					&& word2[5] != "_" && word2[6] != "_" && word2[7] != "_") {
 				// 단어 추정 성공
 				a.setEnabled(false);
 				b.setEnabled(false);
@@ -1021,7 +1025,8 @@ public class HangmanEx extends JFrame implements ActionListener {
 		}
 
 		if (word_length == 9) {
-			if (word2[0] != "_" && word2[1] != "_" && word2[2] != "_" && word2[3] != "_" && word2[4] != "_" && word2[5] != "_" && word2[6] != "_" && word2[7] != "_" && word2[8] != "_") {
+			if (word2[0] != "_" && word2[1] != "_" && word2[2] != "_" && word2[3] != "_" && word2[4] != "_"
+					&& word2[5] != "_" && word2[6] != "_" && word2[7] != "_" && word2[8] != "_") {
 				// 단어 추정 성공
 				a.setEnabled(false);
 				b.setEnabled(false);
@@ -1067,7 +1072,8 @@ public class HangmanEx extends JFrame implements ActionListener {
 		}
 
 		if (word_length == 10) {
-			if (word2[0] != "_" && word2[1] != "_" && word2[2] != "_" && word2[3] != "_" && word2[4] != "_" && word2[5] != "_" && word2[6] != "_" && word2[7] != "_" && word2[8] != "_" && word2[9] != "_") {
+			if (word2[0] != "_" && word2[1] != "_" && word2[2] != "_" && word2[3] != "_" && word2[4] != "_"
+					&& word2[5] != "_" && word2[6] != "_" && word2[7] != "_" && word2[8] != "_" && word2[9] != "_") {
 				// 단어 추정 성공
 				a.setEnabled(false);
 				b.setEnabled(false);
@@ -1113,7 +1119,9 @@ public class HangmanEx extends JFrame implements ActionListener {
 		}
 
 		if (word_length == 11) {
-			if (word2[0] != "_" && word2[1] != "_" && word2[2] != "_" && word2[3] != "_" && word2[4] != "_" && word2[5] != "_" && word2[6] != "_" && word2[7] != "_" && word2[8] != "_" && word2[9] != "_" && word2[10] != "_") {
+			if (word2[0] != "_" && word2[1] != "_" && word2[2] != "_" && word2[3] != "_" && word2[4] != "_"
+					&& word2[5] != "_" && word2[6] != "_" && word2[7] != "_" && word2[8] != "_" && word2[9] != "_"
+					&& word2[10] != "_") {
 				// 단어 추정 성공
 				a.setEnabled(false);
 				b.setEnabled(false);
@@ -1159,7 +1167,9 @@ public class HangmanEx extends JFrame implements ActionListener {
 		}
 
 		if (word_length == 12) {
-			if (word2[0] != "_" && word2[1] != "_" && word2[2] != "_" && word2[3] != "_" && word2[4] != "_" && word2[5] != "_" && word2[6] != "_" && word2[7] != "_" && word2[8] != "_" && word2[9] != "_" && word2[10] != "_" && word2[11] != "_") {
+			if (word2[0] != "_" && word2[1] != "_" && word2[2] != "_" && word2[3] != "_" && word2[4] != "_"
+					&& word2[5] != "_" && word2[6] != "_" && word2[7] != "_" && word2[8] != "_" && word2[9] != "_"
+					&& word2[10] != "_" && word2[11] != "_") {
 				// 단어 추정 성공
 				a.setEnabled(false);
 				b.setEnabled(false);
