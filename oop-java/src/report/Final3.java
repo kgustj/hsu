@@ -86,12 +86,23 @@ public class Final3 extends JFrame {
 			String input = b.getText();
 
 			switch (input) {
-			case "AC" -> clear();
-			case "⌫" -> backspace();
-			case "(" -> openParen();
-			case ")" -> closeParen();
-			case "=" -> calculate();
-			default -> append(input); // 숫자, 연산자, 점
+			case "AC":
+				clear();
+				break;
+			case "⌫":
+				backspace();
+				break;
+			case "(":
+				openParen();
+				break;
+			case ")":
+				closeParen();
+				break;
+			case "=":
+				calculate();
+				break;
+			default:
+				append(input); // 숫자, 연산자, 점
 			}
 		}
 	}
@@ -115,17 +126,43 @@ public class Final3 extends JFrame {
 	// 글자 키 처리 (계산기에서 안 쓰는 키는 무시)
 	private void typeKey(char key) {
 		switch (key) {
-		case '=' -> calculate();
-		case '(' -> openParen();
-		case ')' -> closeParen();
-		case '*' -> append("×");
-		case '/' -> append("÷");
-		case '^' -> append("^");
-		case '0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '.', '+', '-' -> append(Character.toString(key));
+		case '=':
+			calculate();
+			break;
+		case '(':
+			openParen();
+			break;
+		case ')':
+			closeParen();
+			break;
+		case '*':
+			append("×");
+			break;
+		case '/':
+			append("÷");
+			break;
+		case '^':
+			append("^");
+			break;
+		case '0':
+		case '1':
+		case '2':
+		case '3':
+		case '4':
+		case '5':
+		case '6':
+		case '7':
+		case '8':
+		case '9':
+		case '.':
+		case '+':
+		case '-':
+			append(Character.toString(key));
+			break;
 		}
 	}
 
-	// 누른 키를 계산기 글자로 바꾸기 (한글 입력 상태에서는 getKeyChar()가 ( ) + 등을 못 줄 수 있어 키 코드와 Shift 로 한 번 더 확인)
+	// 누른 키를 계산기 글자로 바꾸기 (한글 입력 상태에서는 getKeyChar()가 안 맞을 수 있어 키 코드와 Shift 로 확인)
 	private char toKeyChar(KeyEvent e) {
 		char key = e.getKeyChar();
 		if ("0123456789.+-*/=()^".indexOf(key) >= 0) {
@@ -134,25 +171,36 @@ public class Final3 extends JFrame {
 
 		int code = e.getKeyCode();
 		if (e.isShiftDown()) {
-			return switch (code) {
-			case KeyEvent.VK_9 -> '(';
-			case KeyEvent.VK_0 -> ')';
-			case KeyEvent.VK_8 -> '*';
-			case KeyEvent.VK_6 -> '^';
-			case KeyEvent.VK_EQUALS -> '+';
-			default -> 0;
-			};
+			switch (code) {
+			case KeyEvent.VK_9:
+				return '(';
+			case KeyEvent.VK_0:
+				return ')';
+			case KeyEvent.VK_8:
+				return '*';
+			case KeyEvent.VK_6:
+				return '^';
+			case KeyEvent.VK_EQUALS:
+				return '+';
+			default:
+				return 0;
+			}
 		}
 		if (code >= KeyEvent.VK_0 && code <= KeyEvent.VK_9) {
 			return (char) ('0' + (code - KeyEvent.VK_0));
 		}
-		return switch (code) {
-		case KeyEvent.VK_EQUALS -> '=';
-		case KeyEvent.VK_MINUS -> '-';
-		case KeyEvent.VK_SLASH -> '/';
-		case KeyEvent.VK_PERIOD -> '.';
-		default -> 0; // 계산기에서 안 쓰는 키
-		};
+		switch (code) {
+		case KeyEvent.VK_EQUALS:
+			return '=';
+		case KeyEvent.VK_MINUS:
+			return '-';
+		case KeyEvent.VK_SLASH:
+			return '/';
+		case KeyEvent.VK_PERIOD:
+			return '.';
+		default:
+			return 0; // 계산기에서 안 쓰는 키
+		}
 	}
 
 	// AC: 처음 상태로
@@ -370,22 +418,34 @@ class PostfixCalculator {
 		if (op == null) {
 			return -1; // 스택이 비어 있음
 		}
-		return switch (op.charAt(0)) {
-		case '^' -> 4;
-		case '*', '/', '~' -> 2;
-		case '+', '-' -> 1;
-		default -> 0; // '('
-		};
+		switch (op.charAt(0)) {
+		case '^':
+			return 4;
+		case '*':
+		case '/':
+		case '~':
+			return 2;
+		case '+':
+		case '-':
+			return 1;
+		default:
+			return 0; // '('
+		}
 	}
 
 	// PIE: In Expression 의 우선순위
 	private int PIE(String op) {
-		return switch (op.charAt(0)) {
-		case '(' -> 6;
-		case '^' -> 5;
-		case '*', '/' -> 2;
-		default -> 1; // '+', '-'
-		};
+		switch (op.charAt(0)) {
+		case '(':
+			return 6;
+		case '^':
+			return 5;
+		case '*':
+		case '/':
+			return 2;
+		default:
+			return 1; // '+', '-'
+		}
 	}
 
 	// 중위식 -> 후위식
@@ -459,14 +519,20 @@ class PostfixCalculator {
 
 	// 연산자 하나 계산
 	private double operate(double a, double b, char op) {
-		return switch (op) {
-		case '+' -> a + b;
-		case '-' -> a - b;
-		case '*' -> a * b;
-		case '/' -> a / b;
-		case '^' -> Math.pow(a, b);
-		default -> 0; // + - * / 말고는 들어올 일 없음
-		};
+		switch (op) {
+		case '+':
+			return a + b;
+		case '-':
+			return a - b;
+		case '*':
+			return a * b;
+		case '/':
+			return a / b;
+		case '^':
+			return Math.pow(a, b);
+		default:
+			return 0; // + - * / 말고는 들어올 일 없음
+		}
 	}
 }
 
