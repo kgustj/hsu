@@ -22,14 +22,6 @@ conn.connect();
 app.set("view engine", "ejs");
 app.set("views", "./views");
 
-app.listen(port, (err) => {
-    if (err) {
-        console.log("❌ 서버 시작 오류: " + err.message);
-        process.exit(1);
-    }
-    console.log(`${port}번 포트에서 대기중...`);
-});
-
 // 메인 화면
 app.get("/", (req, res) => {
     return res.render("ejsMain");
@@ -107,4 +99,12 @@ app.post("/goods/delete/:goods_no", (req, res) => {
             </script>
         `);
     });
+});
+
+app.listen(port, (err) => {
+    if (err) {
+        console.log("❌ 서버 시작 오류: " + err.message);
+        process.exit(1);
+    }
+    console.log(`✅ ${port}번 포트에서 대기중...`);
 });

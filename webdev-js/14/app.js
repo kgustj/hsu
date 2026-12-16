@@ -24,6 +24,14 @@ const db_info = {
 const conn = mysql.createConnection(db_info);
 conn.connect();
 
+app.listen(port, (err) => {
+    if (err) {
+        console.log("❌ 서버 시작 오류: " + err.message);
+        process.exit(1);
+    }
+    console.log(`✅ ${port}번 포트에서 대기중...`);
+});
+
 // 메인 화면
 app.get("/", (req, res) => {
     return res.render("ejsMain");
@@ -137,12 +145,4 @@ app.delete("/goods/:goods_no", (req, res) => {
             </script>
         `);
     });
-});
-
-app.listen(port, (err) => {
-    if (err) {
-        console.log("❌ 서버 시작 오류: " + err.message);
-        process.exit(1);
-    }
-    console.log(`${port}번 포트에서 대기중...`);
 });
