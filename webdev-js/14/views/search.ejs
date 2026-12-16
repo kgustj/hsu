@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8" />
+        <title>굿즈 검색</title>
+        <style>
+            table,
+            th,
+            td {
+                border: 1px solid lightgray;
+                text-align: center;
+                border-collapse: collapse;
+                padding: 5px;
+            }
+
+            th {
+                background-color: lightgreen;
+            }
+
+            table {
+                width: 500px;
+            }
+
+            a {
+                text-decoration: none;
+            }
+        </style>
+    </head>
+    <body>
+        <h3>굿즈 검색</h3>
+        <form action="/goods/search" method="GET">
+            <input type="text" name="goods" value="<%= goods %>" placeholder="제품명 검색" />
+            <input type="submit" value="검색" />
+        </form>
+        <br />
+        <table>
+            <thead>
+                <tr>
+                    <th>번호</th>
+                    <th>제품명</th>
+                    <th>가격</th>
+                    <th>수량</th>
+                    <th>수정</th>
+                    <th>삭제</th>
+                </tr>
+            </thead>
+            <tbody>
+                <% data.forEach((el) => { %>
+                <tr>
+                    <td><%= el.goods_no %></td>
+                    <td><%= el.goods %></td>
+                    <td><%= el.price %></td>
+                    <td><%= el.quantity %></td>
+                    <td>
+                        <input type="button" value="수정" onclick="location.href = '/goods/edit/<%= el.goods_no %>'" />
+                    </td>
+                    <td>
+                        <form action="/goods/<%= el.goods_no %>?_method=DELETE" method="post">
+                            <input type="submit" value="삭제" />
+                        </form>
+                    </td>
+                </tr>
+                <% }) %>
+            </tbody>
+        </table>
+    </body>
+</html>
